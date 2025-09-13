@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Fergusson College",
+        "location": "Pune",
+        "stream": ["Science", "Arts"],
+        "caste": ["Open", "OBC", "SC", "ST"],
+        "minMarks": 60
+    },
+    {
+        "name": "COEP Technological University",
+        "location": "Pune",
+        "stream": ["Engineering"],
+        "caste": ["Open", "OBC", "SC", "ST"],
+        "minMarks": 75
+    },
+    {
+        "name": "St. Xavier's College",
+        "location": "Mumbai",
+        "stream": ["Science", "Commerce", "Arts"],
+        "caste": ["Open", "OBC", "SC"],
+        "minMarks": 65
+    },
+    {
+        "name": "Government College of Engineering",
+        "location": "Aurangabad",
+        "stream": ["Engineering"],
+        "caste": ["Open", "OBC", "SC", "ST"],
+        "minMarks": 70
+    },
+    {
+        "name": "Modern College",
+        "location": "Pune",
+        "stream": ["Science", "Commerce", "Arts"],
+        "caste": ["Open", "OBC", "SC", "ST"],
+        "minMarks": 55
+    }
+]
